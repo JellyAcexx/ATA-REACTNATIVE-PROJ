@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Expo generated files
+.expo/
+.git-backups/
+
+# Environment files and logs
+.env
+.env.*
+*.log

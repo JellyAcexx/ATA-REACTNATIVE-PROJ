@@ -1,0 +1,935 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Simple Calculator Integration Test adds decimal numbers 1`] = `
+<RCTSafeAreaView
+  style={
+    {
+      "backgroundColor": "#f4f4f4",
+      "flex": 1,
+      "justifyContent": "center",
+      "padding": 20,
+    }
+  }
+>
+  <Text
+    style={
+      {
+        "fontSize": 30,
+        "fontWeight": "bold",
+        "marginBottom": 25,
+        "textAlign": "center",
+      }
+    }
+  >
+    Simple Calculator
+  </Text>
+  <TextInput
+    keyboardType="numeric"
+    onChangeText={[Function]}
+    placeholder="Enter First Number"
+    style={
+      {
+        "backgroundColor": "#fff",
+        "borderColor": "#999",
+        "borderRadius": 8,
+        "borderWidth": 1,
+        "fontSize": 18,
+        "marginBottom": 15,
+        "padding": 12,
+      }
+    }
+    testID="input1"
+    value="2.5"
+  />
+  <TextInput
+    keyboardType="numeric"
+    onChangeText={[Function]}
+    placeholder="Enter Second Number"
+    style={
+      {
+        "backgroundColor": "#fff",
+        "borderColor": "#999",
+        "borderRadius": 8,
+        "borderWidth": 1,
+        "fontSize": 18,
+        "marginBottom": 15,
+        "padding": 12,
+      }
+    }
+    testID="input2"
+    value="3.5"
+  />
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "backgroundColor": "#007AFF",
+        "borderRadius": 8,
+        "marginTop": 10,
+        "opacity": 1,
+        "padding": 15,
+      }
+    }
+    testID="addButton"
+  >
+    <Text
+      style={
+        {
+          "color": "#fff",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "textAlign": "center",
+        }
+      }
+    >
+      ADD
+    </Text>
+  </View>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "backgroundColor": "#E74C3C",
+        "borderRadius": 8,
+        "marginTop": 10,
+        "opacity": 1,
+        "padding": 15,
+      }
+    }
+    testID="clearButton"
+  >
+    <Text
+      style={
+        {
+          "color": "#fff",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "textAlign": "center",
+        }
+      }
+    >
+      CLEAR
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "marginTop": 30,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "fontSize": 28,
+          "fontWeight": "bold",
+        }
+      }
+      testID="resultText"
+    >
+      Result: 
+      6
+    </Text>
+  </View>
+</RCTSafeAreaView>
+`;
+
+exports[`Simple Calculator Integration Test adds negative numbers 1`] = `
+<RCTSafeAreaView
+  style={
+    {
+      "backgroundColor": "#f4f4f4",
+      "flex": 1,
+      "justifyContent": "center",
+      "padding": 20,
+    }
+  }
+>
+  <Text
+    style={
+      {
+        "fontSize": 30,
+        "fontWeight": "bold",
+        "marginBottom": 25,
+        "textAlign": "center",
+      }
+    }
+  >
+    Simple Calculator
+  </Text>
+  <TextInput
+    keyboardType="numeric"
+    onChangeText={[Function]}
+    placeholder="Enter First Number"
+    style={
+      {
+        "backgroundColor": "#fff",
+        "borderColor": "#999",
+        "borderRadius": 8,
+        "borderWidth": 1,
+        "fontSize": 18,
+        "marginBottom": 15,
+        "padding": 12,
+      }
+    }
+    testID="input1"
+    value="-5"
+  />
+  <TextInput
+    keyboardType="numeric"
+    onChangeText={[Function]}
+    placeholder="Enter Second Number"
+    style={
+      {
+        "backgroundColor": "#fff",
+        "borderColor": "#999",
+        "borderRadius": 8,
+        "borderWidth": 1,
+        "fontSize": 18,
+        "marginBottom": 15,
+        "padding": 12,
+      }
+    }
+    testID="input2"
+    value="2"
+  />
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "backgroundColor": "#007AFF",
+        "borderRadius": 8,
+        "marginTop": 10,
+        "opacity": 1,
+        "padding": 15,
+      }
+    }
+    testID="addButton"
+  >
+    <Text
+      style={
+        {
+          "color": "#fff",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "textAlign": "center",
+        }
+      }
+    >
+      ADD
+    </Text>
+  </View>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "backgroundColor": "#E74C3C",
+        "borderRadius": 8,
+        "marginTop": 10,
+        "opacity": 1,
+        "padding": 15,
+      }
+    }
+    testID="clearButton"
+  >
+    <Text
+      style={
+        {
+          "color": "#fff",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "textAlign": "center",
+        }
+      }
+    >
+      CLEAR
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "marginTop": 30,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "fontSize": 28,
+          "fontWeight": "bold",
+        }
+      }
+      testID="resultText"
+    >
+      Result: 
+      -3
+    </Text>
+  </View>
+</RCTSafeAreaView>
+`;
+
+exports[`Simple Calculator Integration Test adds two positive numbers 1`] = `
+<RCTSafeAreaView
+  style={
+    {
+      "backgroundColor": "#f4f4f4",
+      "flex": 1,
+      "justifyContent": "center",
+      "padding": 20,
+    }
+  }
+>
+  <Text
+    style={
+      {
+        "fontSize": 30,
+        "fontWeight": "bold",
+        "marginBottom": 25,
+        "textAlign": "center",
+      }
+    }
+  >
+    Simple Calculator
+  </Text>
+  <TextInput
+    keyboardType="numeric"
+    onChangeText={[Function]}
+    placeholder="Enter First Number"
+    style={
+      {
+        "backgroundColor": "#fff",
+        "borderColor": "#999",
+        "borderRadius": 8,
+        "borderWidth": 1,
+        "fontSize": 18,
+        "marginBottom": 15,
+        "padding": 12,
+      }
+    }
+    testID="input1"
+    value="10"
+  />
+  <TextInput
+    keyboardType="numeric"
+    onChangeText={[Function]}
+    placeholder="Enter Second Number"
+    style={
+      {
+        "backgroundColor": "#fff",
+        "borderColor": "#999",
+        "borderRadius": 8,
+        "borderWidth": 1,
+        "fontSize": 18,
+        "marginBottom": 15,
+        "padding": 12,
+      }
+    }
+    testID="input2"
+    value="15"
+  />
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "backgroundColor": "#007AFF",
+        "borderRadius": 8,
+        "marginTop": 10,
+        "opacity": 1,
+        "padding": 15,
+      }
+    }
+    testID="addButton"
+  >
+    <Text
+      style={
+        {
+          "color": "#fff",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "textAlign": "center",
+        }
+      }
+    >
+      ADD
+    </Text>
+  </View>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "backgroundColor": "#E74C3C",
+        "borderRadius": 8,
+        "marginTop": 10,
+        "opacity": 1,
+        "padding": 15,
+      }
+    }
+    testID="clearButton"
+  >
+    <Text
+      style={
+        {
+          "color": "#fff",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "textAlign": "center",
+        }
+      }
+    >
+      CLEAR
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "marginTop": 30,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "fontSize": 28,
+          "fontWeight": "bold",
+        }
+      }
+      testID="resultText"
+    >
+      Result: 
+      25
+    </Text>
+  </View>
+</RCTSafeAreaView>
+`;
+
+exports[`Simple Calculator Integration Test adds zero correctly 1`] = `
+<RCTSafeAreaView
+  style={
+    {
+      "backgroundColor": "#f4f4f4",
+      "flex": 1,
+      "justifyContent": "center",
+      "padding": 20,
+    }
+  }
+>
+  <Text
+    style={
+      {
+        "fontSize": 30,
+        "fontWeight": "bold",
+        "marginBottom": 25,
+        "textAlign": "center",
+      }
+    }
+  >
+    Simple Calculator
+  </Text>
+  <TextInput
+    keyboardType="numeric"
+    onChangeText={[Function]}
+    placeholder="Enter First Number"
+    style={
+      {
+        "backgroundColor": "#fff",
+        "borderColor": "#999",
+        "borderRadius": 8,
+        "borderWidth": 1,
+        "fontSize": 18,
+        "marginBottom": 15,
+        "padding": 12,
+      }
+    }
+    testID="input1"
+    value="0"
+  />
+  <TextInput
+    keyboardType="numeric"
+    onChangeText={[Function]}
+    placeholder="Enter Second Number"
+    style={
+      {
+        "backgroundColor": "#fff",
+        "borderColor": "#999",
+        "borderRadius": 8,
+        "borderWidth": 1,
+        "fontSize": 18,
+        "marginBottom": 15,
+        "padding": 12,
+      }
+    }
+    testID="input2"
+    value="5"
+  />
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "backgroundColor": "#007AFF",
+        "borderRadius": 8,
+        "marginTop": 10,
+        "opacity": 1,
+        "padding": 15,
+      }
+    }
+    testID="addButton"
+  >
+    <Text
+      style={
+        {
+          "color": "#fff",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "textAlign": "center",
+        }
+      }
+    >
+      ADD
+    </Text>
+  </View>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "backgroundColor": "#E74C3C",
+        "borderRadius": 8,
+        "marginTop": 10,
+        "opacity": 1,
+        "padding": 15,
+      }
+    }
+    testID="clearButton"
+  >
+    <Text
+      style={
+        {
+          "color": "#fff",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "textAlign": "center",
+        }
+      }
+    >
+      CLEAR
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "marginTop": 30,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "fontSize": 28,
+          "fontWeight": "bold",
+        }
+      }
+      testID="resultText"
+    >
+      Result: 
+      5
+    </Text>
+  </View>
+</RCTSafeAreaView>
+`;
+
+exports[`Simple Calculator Integration Test clears all fields and resets the result 1`] = `
+<RCTSafeAreaView
+  style={
+    {
+      "backgroundColor": "#f4f4f4",
+      "flex": 1,
+      "justifyContent": "center",
+      "padding": 20,
+    }
+  }
+>
+  <Text
+    style={
+      {
+        "fontSize": 30,
+        "fontWeight": "bold",
+        "marginBottom": 25,
+        "textAlign": "center",
+      }
+    }
+  >
+    Simple Calculator
+  </Text>
+  <TextInput
+    keyboardType="numeric"
+    onChangeText={[Function]}
+    placeholder="Enter First Number"
+    style={
+      {
+        "backgroundColor": "#fff",
+        "borderColor": "#999",
+        "borderRadius": 8,
+        "borderWidth": 1,
+        "fontSize": 18,
+        "marginBottom": 15,
+        "padding": 12,
+      }
+    }
+    testID="input1"
+    value=""
+  />
+  <TextInput
+    keyboardType="numeric"
+    onChangeText={[Function]}
+    placeholder="Enter Second Number"
+    style={
+      {
+        "backgroundColor": "#fff",
+        "borderColor": "#999",
+        "borderRadius": 8,
+        "borderWidth": 1,
+        "fontSize": 18,
+        "marginBottom": 15,
+        "padding": 12,
+      }
+    }
+    testID="input2"
+    value=""
+  />
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "backgroundColor": "#007AFF",
+        "borderRadius": 8,
+        "marginTop": 10,
+        "opacity": 1,
+        "padding": 15,
+      }
+    }
+    testID="addButton"
+  >
+    <Text
+      style={
+        {
+          "color": "#fff",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "textAlign": "center",
+        }
+      }
+    >
+      ADD
+    </Text>
+  </View>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "backgroundColor": "#E74C3C",
+        "borderRadius": 8,
+        "marginTop": 10,
+        "opacity": 1,
+        "padding": 15,
+      }
+    }
+    testID="clearButton"
+  >
+    <Text
+      style={
+        {
+          "color": "#fff",
+          "fontSize": 18,
+          "fontWeight": "bold",
+          "textAlign": "center",
+        }
+      }
+    >
+      CLEAR
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "marginTop": 30,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "fontSize": 28,
+          "fontWeight": "bold",
+        }
+      }
+      testID="resultText"
+    >
+      Result: 
+    </Text>
+  </View>
+</RCTSafeAreaView>
+`;
